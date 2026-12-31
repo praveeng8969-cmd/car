@@ -1,11 +1,17 @@
-# ZenDrive 1.0
+# ZenDrive 1.1 — Track Edition
 
-- [Download signed APK](ZenDrive_1.0.apk) — 87,014 bytes (~85 KiB)
-- [Dashboard preview](ZenDrive_Dashboard_Preview.png) — illustrative mockup, not a device screenshot
-- [Editable Android Studio project](ZenDrive_Android_Studio_Source.zip)
+- [Download the latest signed APK](ZenDrive_1.1.apk)
+- [Dashboard preview](ZenDrive_1.1_Dashboard_Preview.png) (illustrative visual)
+- [App drawer preview](ZenDrive_1.1_Apps_Preview.png) (illustrative visual)
+- [Editable Android Studio source](ZenDrive_1.1_Android_Studio_Source.zip)
 
-Native Java launcher for Android 8.1/ARMv7, with a champagne-silver Zen illustration, date/time, installed app shortcuts, offline welcome, and a brief launcher startup animation. It does not change the firmware-level boot animation. No internet permission, no persistent background service, no native library or animated wallpaper.
+Native Android 8.1+ launcher for the ARMv7 head unit, with larger clock and date, no extraneous dashboard text, a track backdrop, a one-time sliding/settling car entry, a full-size app grid, conditional Phone Link, and an offline greeting scripted as “Welcome, Karthik. Have a safe drive.” The speaker menu also permits a short user-supplied audio file. No continuous animation, network permission, root, or firmware modifications.
 
-Install and test while safely parked. Keep the factory launcher and system apps, and confirm factory camera/audio controls before choosing ZenDrive as the default Home app. Vehicle ignition/wake detection varies by firmware; the greeting and reveal run after Android boot or a long screen-off interval observed by the running launcher. This APK is signed and statically verified, but has not been run on the physical head unit. It uses a separate package from the original MiniDrive launcher.
+The APK uses the same signer and package ID as ZenDrive 1.0 with versionCode 2, so it is an in-place update. Test while parked. The signature and APK structure are verified; animation, OEM sleep/wake, pronunciation, and actual layout on the physical device have not been runtime-tested. The actual Android/vendor boot logo and animation require the manufacturer's supported settings.
 
-SHA-256 (APK): `415599716eba1363ae2438bdd433912436b7958141d67ff1229f109dadef1a85`
+APK SHA-256: `027d382ca3e330931abacd99ec58b1216c362ebcca5382356030ab83e5faa475`
+
+## Previous version
+- [ZenDrive 1.0 APK](ZenDrive_1.0.apk)
+- [Source](ZenDrive_Android_Studio_Source.zip)
+- [Preview](ZenDrive_Dashboard_Preview.png)
